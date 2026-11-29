@@ -8,13 +8,13 @@ export default {
   languageNavigation: "Wybierz język",
   introductionLabel: "CV i portfolio",
   location: "Warszawa, Polska",
-  headline: "Zrozumieć biznes. Usprawnić codzienną pracę.",
+  headline: "Łączę potrzeby biznesu z technologią.",
   introduction:
-    "Pracuję z danymi biznesowymi, procesami i automatyzacją w Dentons. Lubię rozumieć, jak wygląda codzienna praca, szukać możliwości jej usprawnienia i przekładać tę wiedzę na przydatne narzędzia.",
+    "Jestem absolwentką informatyki i pracuję na styku danych biznesowych, usprawniania procesów i automatyzacji. W Dentons analizuję problemy operacyjne, przekładam potrzeby biznesowe na praktyczne przepływy pracy oraz wspieram ich wdrażanie i użytkowanie.",
   githubLabel: "Profil na GitHubie",
   focusTitle: "Kierunek rozwoju",
   focus:
-    "Rozwijam się od operacji na danych i automatyzacji w kierunku inżynierii rozwiązań cyfrowych, łącząc wykształcenie informatyczne ze zrozumieniem potrzeb biznesu.",
+    "Rozwijam się w kierunku inżynierii rozwiązań cyfrowych, łącząc analizę biznesową, automatyzację w Power Platform i techniczne rozwiązywanie problemów. W dłuższej perspektywie interesuje mnie architektura rozwiązań.",
   about: [
     "Moje doświadczenie łączy pracę z danymi finansowymi i biznesowymi z usprawnianiem procesów. Współpracuję z międzynarodowymi zespołami, analizuję problemy i pomagam przekładać złożone procesy na jasne, powtarzalne działania.",
     "Interesuje mnie cały proces: od zrozumienia potrzeby biznesowej przez budowę i testowanie rozwiązania po dokumentację i wsparcie użytkowników. W dłuższej perspektywie chcę rozwijać się w kierunku architektury rozwiązań.",
@@ -73,13 +73,13 @@ export default {
     },
     dentons: {
       summary:
-        "Praca z danymi biznesowymi i klientowskimi, automatyzacja procesów oraz wsparcie zespołów w międzynarodowej kancelarii.",
+        "Operacje na danych biznesowych i praktyczne rozwiązania cyfrowe dla międzynarodowej kancelarii: analiza problemów, automatyzacja i wsparcie użytkowników.",
       note: "Awansowałam na stanowisko Specialist; podany okres zatrudnienia obejmuje również poprzednią rolę Junior.",
       bullets: [
-        "Utrzymuję i weryfikuję dane biznesowe, analizuję niespójności i współpracuję z interesariuszami przy rozwiązywaniu problemów operacyjnych.",
-        "Buduję i testuję przepływy Power Automate, łącząc raporty z dodatkowymi danymi z Excela.",
-        "Wspieram wdrożenie 3E poprzez instrukcje procesowe, dokumentację i praktyczne narzędzia.",
-        "Tworzę rejestry i dokumentację, szkolę współpracowników i wspieram wdrażanie nowych sposobów pracy.",
+        "Analizuję niespójności danych biznesowych i problemy operacyjne, współpracując z interesariuszami regionalnymi i globalnymi w poszukiwaniu praktycznych rozwiązań.",
+        "Zaprojektowałam i wdrożyłam proces codziennego raportowania i obsługi Master File z wykorzystaniem Power Automate, Power BI, raportów stronicowanych i Excela, z uwzględnieniem wyjątków.",
+        "Wspieram wdrożenie 3E poprzez dokumentację procesów, instrukcje i praktyczne narzędzia, w tym kalkulator rabatów.",
+        "Tworzę rejestry i przepływy do obsługi przypomnień, szkolę współpracowników i stażystów oraz wspieram wdrażanie usprawnionych procesów.",
       ],
     },
     pontera: {
