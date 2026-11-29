@@ -10,14 +10,14 @@ export default {
   location: "Warsaw, Poland",
   headline: "Bridging business operations and technology.",
   introduction:
-    "I am a Computer Science graduate working at the intersection of business data, process improvement and automation. At Dentons, I investigate operational problems, translate business needs into practical workflows, and support their implementation and adoption.",
+    "Computer Science graduate and Data Maintenance Specialist with practical experience in business analysis, process improvement and digital solutions. I translate stakeholder needs into operational workflows and support their implementation, testing and adoption.",
   githubLabel: "GitHub profile",
   focusTitle: "Where I’m heading",
   focus:
-    "My focus is digital solutions engineering: combining business analysis, Power Platform automation and technical problem-solving, with a longer-term interest in solution architecture.",
+    "My focus is Business Analysis and Digital Solutions Engineering. I am developing formal requirements and project documentation skills, with solution architecture as a longer-term learning goal.",
   about: [
-    "My experience connects finance-related data operations with process improvement. I work with international stakeholders, investigate issues, and help colleagues turn complex processes into clear, repeatable work.",
-    "I’m especially interested in the whole path from understanding a business need to building a solution, testing it, documenting it, and helping people use it. My longer-term direction is solution architecture.",
+    "I apply requirements elicitation through observation, job shadowing and stakeholder feedback, alongside AS-IS and TO-BE process analysis, change impact assessment and solution evaluation.",
+    "I am familiar with predictive (Waterfall) and adaptive (Agile) delivery approaches, with practical experience in iterative and incremental development. I am developing formal requirements documentation and process modelling skills.",
   ],
   nav: {
     experience: "Experience",
@@ -120,9 +120,8 @@ export default {
         "Data processing, Python/R scripting, SQL fundamentals, and spreadsheet automation with TypeScript, Office Scripts, VBA, and Power Query.",
     },
     collaboration: {
-      title: "Business & people",
-      description:
-        "Understanding requirements, improving processes, documenting decisions, and supporting users.",
+      title: "Business analysis & process improvement",
+      description: "Requirements elicitation, stakeholder engagement, AS-IS / TO-BE analysis, pilot planning, change impact assessment and solution evaluation. Formal BA documentation is a development focus.",
     },
   },
   spokenLanguages: {
@@ -145,22 +144,19 @@ export default {
   },
   projects: {
     "daily-report": {
-      title: "Master File reporting & workflow tool",
+      title: "Operational process transformation & workflow management",
       context: "Professional work · Dentons",
-      summary:
-        "A Jira-dashboard-inspired operational tool combining daily reporting, Master File splitting, and exception handling within a restricted toolset.",
-      problem:
-        "The team needed a clear view of daily work and individual exceptions. Available tools were limited, and stakeholders required a deliberately simple user experience.",
+      summary: "An integrated, Excel-based operational solution combining automated reporting, structured data maintenance, Jira-inspired work allocation and team-level analytics.",
+      problem: "The team needed to improve information retrieval, data quality, recurring workload allocation and performance visibility, while retaining Excel as the operational interface.",
       contribution: [
-        "Designed and implemented one workflow covering daily reporting and Master File splitting, rather than separate projects.",
-        "Connected Power BI and paginated report output with Excel enrichment, notes, and individual exceptions through Power Automate.",
-        "Adapted a dashboard-inspired approach to the permitted tools and strict stakeholder requirements for simplicity.",
-        "Prepared process guidance and helped colleagues use the tool in daily work.",
+        "Elicited requirements through job shadowing, observation and stakeholder feedback; analysed and presented AS-IS and TO-BE workflows to the team.",
+        "Designed and implemented a reporting pipeline from Elite 3E via Power BI, paginated reports and Power Automate into an Excel-based operational solution.",
+        "Redesigned the maintenance of client-related information and exceptions, and built Jira-inspired work allocation, status tracking and a team statistics dashboard within the available toolset.",
+        "Agreed a two-week pilot with management, estimated the temporary productivity impact of training and testing, and incorporated user feedback and issue reports into iterative refinements.",
+        "Reported evaluation findings and team feedback to management, focusing on operational errors, information retrieval time and recurring workload distribution.",
       ],
-      outcome:
-        "Implemented for team use, supporting more consistent reporting and less repetitive preparation. No numerical impact is claimed.",
-      limitation:
-        "High-level professional summary. Employer data, internal code, system details, and confidential instructions are not published.",
+      outcome: "Implemented for team use. Evaluation indicated fewer mistakes and less time spent finding information and distributing work. No quantified improvement is claimed.",
+      limitation: "High-level professional case study. Employer screenshots, internal data, code and confidential business rules are excluded. Formal acceptance sign-off and quantified baseline comparisons are not claimed.",
     },
     "follow-up": {
       title: "Email follow-up automation",
