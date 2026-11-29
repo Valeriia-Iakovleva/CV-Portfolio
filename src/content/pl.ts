@@ -8,16 +8,16 @@ export default {
   languageNavigation: "Wybierz język",
   introductionLabel: "CV i portfolio",
   location: "Warszawa, Polska",
-  headline: "Zrozumieć biznes. Usprawnić codzienną pracę.",
+  headline: "Łączę potrzeby biznesu z technologią.",
   introduction:
-    "Pracuję z danymi biznesowymi, procesami i automatyzacją w Dentons. Lubię rozumieć, jak wygląda codzienna praca, szukać możliwości jej usprawnienia i przekładać tę wiedzę na przydatne narzędzia.",
+    "Jestem absolwentką informatyki i Data Maintenance Specialist z praktycznym doświadczeniem w analizie biznesowej, usprawnianiu procesów i tworzeniu rozwiązań cyfrowych. Przekładam potrzeby interesariuszy na praktyczne procesy oraz wspieram ich wdrażanie, testowanie i użytkowanie.",
   githubLabel: "Profil na GitHubie",
   focusTitle: "Kierunek rozwoju",
   focus:
-    "Rozwijam się od operacji na danych i automatyzacji w kierunku inżynierii rozwiązań cyfrowych, łącząc wykształcenie informatyczne ze zrozumieniem potrzeb biznesu.",
+    "Koncentruję się na analizie biznesowej i inżynierii rozwiązań cyfrowych. Rozwijam umiejętności formalnego dokumentowania wymagań i projektów, a architektura rozwiązań jest moim długoterminowym celem edukacyjnym.",
   about: [
-    "Moje doświadczenie łączy pracę z danymi finansowymi i biznesowymi z usprawnianiem procesów. Współpracuję z międzynarodowymi zespołami, analizuję problemy i pomagam przekładać złożone procesy na jasne, powtarzalne działania.",
-    "Interesuje mnie cały proces: od zrozumienia potrzeby biznesowej przez budowę i testowanie rozwiązania po dokumentację i wsparcie użytkowników. W dłuższej perspektywie chcę rozwijać się w kierunku architektury rozwiązań.",
+    "Stosuję techniki pozyskiwania wymagań, takie jak obserwacja pracy (job shadowing) i zbieranie informacji zwrotnej od interesariuszy. Mam praktyczne doświadczenie w analizie procesów AS-IS i TO-BE, ocenie wpływu zmian i ewaluacji rozwiązań.",
+    "Znam podejścia predykcyjne (Waterfall) i adaptacyjne (Agile), a praktyczne doświadczenie zdobywam w rozwoju iteracyjnym i przyrostowym. Rozwijam umiejętności formalnego dokumentowania wymagań i modelowania procesów.",
   ],
   nav: {
     experience: "Doświadczenie",
@@ -73,13 +73,13 @@ export default {
     },
     dentons: {
       summary:
-        "Praca z danymi biznesowymi i klientowskimi, automatyzacja procesów oraz wsparcie zespołów w międzynarodowej kancelarii.",
+        "Operacje na danych biznesowych i praktyczne rozwiązania cyfrowe dla międzynarodowej kancelarii: analiza problemów, automatyzacja i wsparcie użytkowników.",
       note: "Awansowałam na stanowisko Specialist; podany okres zatrudnienia obejmuje również poprzednią rolę Junior.",
       bullets: [
-        "Utrzymuję i weryfikuję dane biznesowe, analizuję niespójności i współpracuję z interesariuszami przy rozwiązywaniu problemów operacyjnych.",
-        "Buduję i testuję przepływy Power Automate, łącząc raporty z dodatkowymi danymi z Excela.",
-        "Wspieram wdrożenie 3E poprzez instrukcje procesowe, dokumentację i praktyczne narzędzia.",
-        "Tworzę rejestry i dokumentację, szkolę współpracowników i wspieram wdrażanie nowych sposobów pracy.",
+        "Analizuję niespójności danych biznesowych i problemy operacyjne, współpracując z interesariuszami regionalnymi i globalnymi w poszukiwaniu praktycznych rozwiązań.",
+        "Zaprojektowałam i wdrożyłam proces codziennego raportowania i obsługi Master File z wykorzystaniem Power Automate, Power BI, raportów stronicowanych i Excela, z uwzględnieniem wyjątków.",
+        "Wspieram wdrożenie 3E poprzez dokumentację procesów, instrukcje i praktyczne narzędzia, w tym kalkulator rabatów.",
+        "Tworzę rejestry i przepływy do obsługi przypomnień, szkolę współpracowników i stażystów oraz wspieram wdrażanie usprawnionych procesów.",
       ],
     },
     pontera: {
@@ -119,9 +119,8 @@ export default {
         "Przetwarzanie danych, skrypty w Pythonie i R, podstawy SQL oraz automatyzacja arkuszy z użyciem TypeScript, Office Scripts, VBA i Power Query.",
     },
     collaboration: {
-      title: "Biznes i współpraca",
-      description:
-        "Zrozumienie wymagań, usprawnianie procesów, dokumentowanie decyzji i wsparcie użytkowników.",
+      title: "Analiza biznesowa i usprawnianie procesów",
+      description: "Pozyskiwanie wymagań, współpraca z interesariuszami, analiza AS-IS / TO-BE, planowanie pilotażu, ocena wpływu zmian i ewaluacja rozwiązań. Rozwijam umiejętności formalnej dokumentacji BA.",
     },
   },
   spokenLanguages: {
@@ -144,22 +143,19 @@ export default {
   },
   projects: {
     "daily-report": {
-      title: "Narzędzie do raportowania i obsługi Master File",
+      title: "Transformacja procesów operacyjnych i zarządzanie pracą",
       context: "Projekt zawodowy · Dentons",
-      summary:
-        "Narzędzie operacyjne inspirowane dashboardem Jira, łączące raportowanie dzienne, dzielenie Master File i obsługę wyjątków przy ograniczonym zestawie narzędzi.",
-      problem:
-        "Zespół potrzebował przejrzystego obrazu codziennej pracy i indywidualnych wyjątków. Dostępne narzędzia były ograniczone, a interesariusze wymagali bardzo prostej obsługi.",
+      summary: "Zintegrowane rozwiązanie operacyjne w Excelu, łączące automatyczne raportowanie, uporządkowane utrzymanie danych, przydzielanie pracy inspirowane Jira i analitykę zespołu.",
+      problem: "Zespół potrzebował usprawnić wyszukiwanie informacji, jakość danych, cykliczny podział pracy i monitorowanie wyników, zachowując Excel jako interfejs operacyjny.",
       contribution: [
-        "Zaprojektowałam i wdrożyłam jeden proces obejmujący raportowanie dzienne i dzielenie Master File, a nie dwa osobne projekty.",
-        "Połączyłam dane z Power BI i raportów stronicowanych z informacjami z Excela, notatkami i wyjątkami przez Power Automate.",
-        "Dostosowałam podejście inspirowane dashboardem do dozwolonych narzędzi i ścisłych wymagań dotyczących prostoty.",
-        "Przygotowałam instrukcje i wspierałam korzystanie z narzędzia w codziennej pracy.",
+        "Pozyskiwałam wymagania poprzez obserwację pracy, job shadowing i informacje zwrotne od interesariuszy; przeanalizowałam i przedstawiłam zespołowi procesy AS-IS i TO-BE.",
+        "Zaprojektowałam i wdrożyłam przepływ danych raportowych z Elite 3E przez Power BI, raporty stronicowane i Power Automate do rozwiązania w Excelu.",
+        "Przeprojektowałam sposób utrzymywania danych związanych z klientami i obsługi wyjątków; stworzyłam przydzielanie zadań inspirowane Jira, śledzenie statusów i dashboard statystyk zespołu w ramach dostępnych narzędzi.",
+        "Uzgodniłam z kierownictwem dwutygodniowy pilotaż, oszacowałam przejściowy wpływ szkoleń i testów na produktywność oraz uwzględniałam uwagi użytkowników i zgłoszenia problemów w kolejnych iteracjach.",
+        "Przedstawiłam kierownictwu wyniki oceny i informacje zwrotne zespołu, koncentrując się na błędach operacyjnych, czasie wyszukiwania informacji i cyklicznym podziale pracy.",
       ],
-      outcome:
-        "Rozwiązanie wdrożone do pracy zespołu: bardziej spójne raportowanie i mniej powtarzalnego przygotowania. Nie podaję niezweryfikowanych wyników liczbowych.",
-      limitation:
-        "Ogólny opis projektu zawodowego. Nie publikuję danych pracodawcy, kodu wewnętrznego, szczegółów systemów ani poufnych instrukcji.",
+      outcome: "Rozwiązanie wdrożono w zespole. Ocena wskazała mniej błędów oraz krótszy czas wyszukiwania informacji i podziału pracy. Nie podaję liczbowych miar poprawy.",
+      limitation: "Ogólny opis projektu zawodowego. Zrzuty ekranu pracodawcy, dane wewnętrzne, kod i poufne reguły biznesowe nie są publikowane. Nie deklaruję formalnego odbioru ani liczbowego porównania z poziomem wyjściowym.",
     },
     "follow-up": {
       title: "Automatyzacja przypomnień e-mail",
