@@ -8,13 +8,13 @@ export default {
   languageNavigation: "Choose language",
   introductionLabel: "CV & Portfolio",
   location: "Warsaw, Poland",
-  headline: "Business understanding. Practical improvements.",
+  headline: "Bridging business operations and technology.",
   introduction:
-    "I work with business data, processes, and automation at Dentons. I enjoy understanding how work gets done, investigating what could work better, and turning that understanding into useful tools.",
+    "I am a Computer Science graduate working at the intersection of business data, process improvement and automation. At Dentons, I investigate operational problems, translate business needs into practical workflows, and support their implementation and adoption.",
   githubLabel: "GitHub profile",
   focusTitle: "Where I’m heading",
   focus:
-    "Growing from data operations and automation toward digital solutions engineering, with a Computer Science foundation and a business-first approach.",
+    "My focus is digital solutions engineering: combining business analysis, Power Platform automation and technical problem-solving, with a longer-term interest in solution architecture.",
   about: [
     "My experience connects finance-related data operations with process improvement. I work with international stakeholders, investigate issues, and help colleagues turn complex processes into clear, repeatable work.",
     "I’m especially interested in the whole path from understanding a business need to building a solution, testing it, documenting it, and helping people use it. My longer-term direction is solution architecture.",
@@ -74,13 +74,13 @@ export default {
     },
     dentons: {
       summary:
-        "Business and client data operations, workflow automation, and support for teams across an international law firm.",
+        "Business data operations and practical digital solutions for an international law firm, combining issue investigation, automation and user enablement.",
       note: "Promoted to Specialist; the employment period below includes my previous Junior role.",
       bullets: [
-        "Maintain and validate business data, investigate inconsistencies, and work with stakeholders to resolve operational issues.",
-        "Build and test Power Automate workflows, bringing together reporting outputs and Excel-based enrichment.",
-        "Support 3E implementation through process guidance, manuals, and practical tools.",
-        "Create trackers and process documentation, train colleagues, and help teams adopt new workflows.",
+        "Investigate business data inconsistencies and operational issues, collaborating with regional and global stakeholders to identify practical solutions.",
+        "Designed and implemented a daily reporting and Master File workflow using Power Automate, Power BI, paginated reports and Excel, including exception handling.",
+        "Support 3E implementation through process documentation, guidance and practical tools, including a discount calculator.",
+        "Develop trackers and follow-up workflows, train colleagues and interns, and support adoption of improved processes.",
       ],
     },
     pontera: {
