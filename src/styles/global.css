@@ -961,7 +961,7 @@ details[open] .details-icon:after {
   .focus-note,
   .print-button,
   .skip-link,
-  .site-footer a {
+  .site-footer {
     display: none !important;
   }
   .introduction {
