@@ -79,6 +79,18 @@ export const projectFacts = [
     live: null,
   },
 ] as const satisfies readonly ProjectFact[];
+export const toastmastersDates = {
+  start: "2026-12-03",
+  firstSpeech: "2026-12-17",
+} as const;
+
+export function formatFullDate(value: string, language: Language) {
+  return new Intl.DateTimeFormat(
+    { en: "en-GB", pl: "pl-PL", uk: "uk-UA" }[language],
+    { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" },
+  ).format(new Date(`${value}T00:00:00Z`));
+}
+
 export const skillTools = {
   automation: [
     "Power Automate",

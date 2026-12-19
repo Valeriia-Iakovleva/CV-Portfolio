@@ -1,5 +1,5 @@
 import type { PortfolioContent } from "./types";
-import { profile } from "./profile";
+import { formatFullDate, profile, toastmastersDates } from "./profile";
 
 export default {
   title: `${profile.name} — CV & Portfolio`,
@@ -199,20 +199,13 @@ export default {
     },
     toastmasters: {
       title: "Toastmasters International",
-      context: "Personal development · Since November 2026",
+      context: `Personal development · ${formatFullDate(toastmastersDates.start, "en")} – Present`,
       summary:
-        "A long-term personal development project, planned for at least one year, focused on public speaking, storytelling and expressing ideas clearly.",
-      problem:
-        "I want to communicate ideas more clearly and confidently, especially when presenting complex topics.",
-      contribution: [
-        "Joined Toastmasters International in November 2026.",
-        "Started preparing my Icebreaker speech.",
-        "Plan to practise prepared speeches and use feedback to improve structure and delivery.",
+        "Developing public speaking, storytelling and clear, structured communication through a commitment of at least one year.",
+      highlights: [
+        `${formatFullDate(toastmastersDates.firstSpeech, "en")} — Delivered my first speech.`,
+        "Table Topics — a particular interest in impromptu speaking and thinking on my feet.",
       ],
-      outcome:
-        "Build a consistent speaking practice and become more confident communicating ideas to different audiences.",
-      limitation:
-        "Ongoing learning project; milestones will be added as they are completed.",
     },
   },
 } satisfies PortfolioContent;

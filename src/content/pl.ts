@@ -1,5 +1,5 @@
 import type { PortfolioContent } from "./types";
-import { profile } from "./profile";
+import { formatFullDate, profile, toastmastersDates } from "./profile";
 
 export default {
   title: `${profile.name} — CV i portfolio`,
@@ -198,20 +198,13 @@ export default {
     },
     toastmasters: {
       title: "Toastmasters International",
-      context: "Rozwój osobisty · Od listopada 2026",
+      context: `Rozwój osobisty · ${formatFullDate(toastmastersDates.start, "pl")} – obecnie`,
       summary:
-        "Długoterminowy projekt rozwoju osobistego, zaplanowany na co najmniej rok, poświęcony wystąpieniom publicznym, opowiadaniu historii i jasnemu przekazywaniu myśli.",
-      problem:
-        "Chcę przekazywać myśli w sposób bardziej jasny i pewny, zwłaszcza podczas prezentowania złożonych tematów.",
-      contribution: [
-        "Dołączyłam do Toastmasters International w listopadzie 2026 roku.",
-        "Rozpoczęłam przygotowania do pierwszego przemówienia (Icebreaker).",
-        "Planuję ćwiczyć przygotowane wystąpienia i korzystać z informacji zwrotnych, aby doskonalić strukturę i sposób prezentacji.",
+        "Rozwijam umiejętności wystąpień publicznych, opowiadania historii i jasnego, uporządkowanego przekazywania myśli w ramach projektu zaplanowanego na co najmniej rok.",
+      highlights: [
+        `${formatFullDate(toastmastersDates.firstSpeech, "pl")} — Wygłosiłam swoje pierwsze przemówienie.`,
+        "Table Topics — szczególnie interesują mnie wystąpienia improwizowane i formułowanie wypowiedzi na bieżąco.",
       ],
-      outcome:
-        "Wypracować regularną praktykę wystąpień i zyskać większą pewność w przekazywaniu myśli różnym odbiorcom.",
-      limitation:
-        "Projekt rozwojowy w toku; kolejne etapy będą dodawane po ich ukończeniu.",
     },
   },
 } satisfies PortfolioContent;

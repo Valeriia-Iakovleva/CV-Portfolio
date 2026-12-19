@@ -24,15 +24,21 @@ export interface ExperienceCopy {
   bullets: string[];
   note?: string;
 }
-export interface ProjectCopy {
+interface ProjectOverview {
   title: string;
   summary: string;
   context: string;
-  problem: string;
-  contribution: string[];
-  outcome: string;
-  limitation: string;
 }
+
+export type ProjectCopy = ProjectOverview & (
+  | {
+      problem: string;
+      contribution: string[];
+      outcome: string;
+      limitation: string;
+    }
+  | { highlights: string[] }
+);
 export interface PortfolioContent {
   title: string;
   description: string;
