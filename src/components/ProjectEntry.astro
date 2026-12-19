@@ -17,16 +17,20 @@ const copy = content.projects[id];
   <h3>{copy.title}</h3>
   <p class="project-summary">{copy.summary}</p>
   {id === 'portfolio' && <p class="live-note">{content.ui.ongoingWebsite}</p>}
-  <ul class="tags" aria-label={content.ui.skillsTitle}>{facts.tools.map(tool => <li>{tool}</li>)}</ul>
-  <details class="project-details">
-    <summary>{content.ui.details}<span class="details-icon" aria-hidden="true"></span></summary>
-    <div class="case-study">
-      <h4>{content.ui.problem}</h4><p>{copy.problem}</p>
-      <h4>{content.ui.contribution}</h4><ul>{copy.contribution.map(item => <li>{item}</li>)}</ul>
-      <h4>{content.ui.outcome}</h4><p>{copy.outcome}</p>
-      <h4>{content.ui.scope}</h4><p>{copy.limitation}</p>
-    </div>
-  </details>
+  {facts.tools.length > 0 && <ul class="tags" aria-label={content.ui.skillsTitle}>{facts.tools.map(tool => <li>{tool}</li>)}</ul>}
+  {'highlights' in copy ? (
+    <ul class="project-highlights">{copy.highlights.map(item => <li>{item}</li>)}</ul>
+  ) : (
+    <details class="project-details">
+      <summary>{content.ui.details}<span class="details-icon" aria-hidden="true"></span></summary>
+      <div class="case-study">
+        <h4>{content.ui.problem}</h4><p>{copy.problem}</p>
+        <h4>{content.ui.contribution}</h4><ul>{copy.contribution.map(item => <li>{item}</li>)}</ul>
+        <h4>{content.ui.outcome}</h4><p>{copy.outcome}</p>
+        <h4>{content.ui.scope}</h4><p>{copy.limitation}</p>
+      </div>
+    </details>
+  )}
   {(facts.repo || facts.pullRequest || facts.live) && <div class="project-links">
     {facts.repo && <a href={facts.repo}>{content.ui.viewSource}<Arrow /></a>}
     {facts.pullRequest && <a href={facts.pullRequest}>{content.ui.viewPR} #{facts.pullRequest.split('/').at(-1)}<Arrow /></a>}

@@ -1,11 +1,12 @@
-Describe the concrete problem and resulting behavior. For content changes, identify the supplied evidence and update English, Polish, and Ukrainian together.
+## Summary
 
-Validation:
+Describe the change and its purpose briefly.
 
-- [ ] `npm ci`, `npm run check`, `npm run build`, and `npm run test:site`
-- [ ] Browser review at desktop and narrow widths when presentation changes; attach actual screenshots
-- [ ] Review print layout when CV content or CSS changes
-- [ ] No private CV files, employer data, credentials, personal contact details, or invented claims in the diff
-- [ ] Commit identity uses GitHub’s privacy-safe noreply address
+## Validation
 
-State remaining limitations. Keep PR validation separate from production deployment.
+- [ ] Type check, build, site and HTML checks
+- [ ] Review desktop, mobile and print layouts if affected
+- [ ] Update all three locales if content changes
+- [ ] Confirm factual accuracy and privacy
+
+Record any remaining limitations here. Keep review screenshots in the PR or temporary review artifacts, not in the source tree.

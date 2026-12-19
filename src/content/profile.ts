@@ -70,7 +70,27 @@ export const projectFacts = [
     pullRequest: "https://github.com/Valeriia-Iakovleva/CV-Portfolio/pull/1",
     live: "https://valeriia-iakovleva.github.io/CV-Portfolio/",
   },
+  {
+    id: "toastmasters",
+    status: "in-progress",
+    tools: [],
+    repo: null,
+    pullRequest: null,
+    live: null,
+  },
 ] as const satisfies readonly ProjectFact[];
+export const toastmastersDates = {
+  start: "2026-12-03",
+  firstSpeech: "2026-12-17",
+} as const;
+
+export function formatFullDate(value: string, language: Language) {
+  return new Intl.DateTimeFormat(
+    { en: "en-GB", pl: "pl-PL", uk: "uk-UA" }[language],
+    { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" },
+  ).format(new Date(`${value}T00:00:00Z`));
+}
+
 export const skillTools = {
   automation: [
     "Power Automate",

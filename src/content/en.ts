@@ -1,5 +1,5 @@
 import type { PortfolioContent } from "./types";
-import { profile } from "./profile";
+import { formatFullDate, profile, toastmastersDates } from "./profile";
 
 export default {
   title: `${profile.name} — CV & Portfolio`,
@@ -19,8 +19,6 @@ export default {
     "My experience connects finance-related data operations with process improvement. I work with international stakeholders, investigate issues, and help colleagues turn complex processes into clear, repeatable work.",
     "I’m especially interested in the whole path from understanding a business need to building a solution, testing it, documenting it, and helping people use it. My longer-term direction is solution architecture.",
   ],
-  professionalDevelopment:
-    "I joined Toastmasters International in November 2026 to develop my public speaking, storytelling, and communication skills.",
   nav: {
     experience: "Experience",
     projects: "Projects",
@@ -198,6 +196,16 @@ export default {
         "The multilingual introduction is live. This expansion adds experience and project summaries for review.",
       limitation:
         "Work in progress. Code and content are developed with AI assistance and reviewed as the site evolves.",
+    },
+    toastmasters: {
+      title: "Toastmasters International",
+      context: `Personal development · ${formatFullDate(toastmastersDates.start, "en")} – Present`,
+      summary:
+        "Developing public speaking, storytelling and clear, structured communication through a commitment of at least one year.",
+      highlights: [
+        `${formatFullDate(toastmastersDates.firstSpeech, "en")} — Delivered my first speech.`,
+        "Table Topics — a particular interest in impromptu speaking and thinking on my feet.",
+      ],
     },
   },
 } satisfies PortfolioContent;

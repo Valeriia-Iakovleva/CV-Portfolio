@@ -1,7 +1,7 @@
 export const languages = ["en", "pl", "uk"] as const;
 export type Language = (typeof languages)[number];
 export type ExperienceId = "dentons" | "pontera" | "worknest" | "epam";
-export type ProjectId = "daily-report" | "follow-up" | "portfolio";
+export type ProjectId = "daily-report" | "follow-up" | "portfolio" | "toastmasters";
 export type SkillId = "automation" | "data" | "collaboration";
 export interface ExperienceFact {
   id: ExperienceId;
@@ -24,15 +24,21 @@ export interface ExperienceCopy {
   bullets: string[];
   note?: string;
 }
-export interface ProjectCopy {
+interface ProjectOverview {
   title: string;
   summary: string;
   context: string;
-  problem: string;
-  contribution: string[];
-  outcome: string;
-  limitation: string;
 }
+
+export type ProjectCopy = ProjectOverview & (
+  | {
+      problem: string;
+      contribution: string[];
+      outcome: string;
+      limitation: string;
+    }
+  | { highlights: string[] }
+);
 export interface PortfolioContent {
   title: string;
   description: string;
@@ -45,7 +51,6 @@ export interface PortfolioContent {
   focus: string;
   focusTitle: string;
   about: string[];
-  professionalDevelopment: string;
   nav: { experience: string; projects: string; about: string; contact: string };
   ui: {
     skip: string;
