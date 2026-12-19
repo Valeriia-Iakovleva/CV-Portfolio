@@ -19,6 +19,8 @@ export default {
     "My experience connects finance-related data operations with process improvement. I work with international stakeholders, investigate issues, and help colleagues turn complex processes into clear, repeatable work.",
     "I’m especially interested in the whole path from understanding a business need to building a solution, testing it, documenting it, and helping people use it. My longer-term direction is solution architecture.",
   ],
+  professionalDevelopment:
+    "I joined Toastmasters International in November 2026 to develop my public speaking, storytelling, and communication skills.",
   nav: {
     experience: "Experience",
     projects: "Projects",

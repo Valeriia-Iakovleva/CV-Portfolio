@@ -45,6 +45,7 @@ export interface PortfolioContent {
   focus: string;
   focusTitle: string;
   about: string[];
+  professionalDevelopment: string;
   nav: { experience: string; projects: string; about: string; contact: string };
   ui: {
     skip: string;
