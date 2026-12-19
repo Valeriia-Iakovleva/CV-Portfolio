@@ -19,6 +19,8 @@ export default {
     "Moje doświadczenie łączy pracę z danymi finansowymi i biznesowymi z usprawnianiem procesów. Współpracuję z międzynarodowymi zespołami, analizuję problemy i pomagam przekładać złożone procesy na jasne, powtarzalne działania.",
     "Interesuje mnie cały proces: od zrozumienia potrzeby biznesowej przez budowę i testowanie rozwiązania po dokumentację i wsparcie użytkowników. W dłuższej perspektywie chcę rozwijać się w kierunku architektury rozwiązań.",
   ],
+  professionalDevelopment:
+    "W listopadzie 2026 roku dołączyłam do Toastmasters International, aby rozwijać umiejętności wystąpień publicznych, opowiadania historii i komunikacji.",
   nav: {
     experience: "Doświadczenie",
     projects: "Projekty",
