@@ -17,7 +17,7 @@ const copy = content.projects[id];
   <h3>{copy.title}</h3>
   <p class="project-summary">{copy.summary}</p>
   {id === 'portfolio' && <p class="live-note">{content.ui.ongoingWebsite}</p>}
-  <ul class="tags" aria-label={content.ui.skillsTitle}>{facts.tools.map(tool => <li>{tool}</li>)}</ul>
+  {facts.tools.length > 0 && <ul class="tags" aria-label={content.ui.skillsTitle}>{facts.tools.map(tool => <li>{tool}</li>)}</ul>}
   <details class="project-details">
     <summary>{content.ui.details}<span class="details-icon" aria-hidden="true"></span></summary>
     <div class="case-study">

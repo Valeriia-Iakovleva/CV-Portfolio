@@ -19,8 +19,6 @@ export default {
     "Moje doświadczenie łączy pracę z danymi finansowymi i biznesowymi z usprawnianiem procesów. Współpracuję z międzynarodowymi zespołami, analizuję problemy i pomagam przekładać złożone procesy na jasne, powtarzalne działania.",
     "Interesuje mnie cały proces: od zrozumienia potrzeby biznesowej przez budowę i testowanie rozwiązania po dokumentację i wsparcie użytkowników. W dłuższej perspektywie chcę rozwijać się w kierunku architektury rozwiązań.",
   ],
-  professionalDevelopment:
-    "W listopadzie 2026 roku dołączyłam do Toastmasters International, aby rozwijać umiejętności wystąpień publicznych, opowiadania historii i komunikacji.",
   nav: {
     experience: "Doświadczenie",
     projects: "Projekty",
@@ -197,6 +195,23 @@ export default {
         "Wielojęzyczne wprowadzenie jest opublikowane. Ta wersja dodaje doświadczenie i opisy projektów do przeglądu.",
       limitation:
         "Projekt w toku. Kod i treści powstają ze wsparciem AI i są weryfikowane w trakcie rozwoju strony.",
+    },
+    toastmasters: {
+      title: "Toastmasters International",
+      context: "Rozwój osobisty · Od listopada 2026",
+      summary:
+        "Długoterminowy projekt rozwoju osobistego, zaplanowany na co najmniej rok, poświęcony wystąpieniom publicznym, opowiadaniu historii i jasnemu przekazywaniu myśli.",
+      problem:
+        "Chcę przekazywać myśli w sposób bardziej jasny i pewny, zwłaszcza podczas prezentowania złożonych tematów.",
+      contribution: [
+        "Dołączyłam do Toastmasters International w listopadzie 2026 roku.",
+        "Rozpoczęłam przygotowania do pierwszego przemówienia (Icebreaker).",
+        "Planuję ćwiczyć przygotowane wystąpienia i korzystać z informacji zwrotnych, aby doskonalić strukturę i sposób prezentacji.",
+      ],
+      outcome:
+        "Wypracować regularną praktykę wystąpień i zyskać większą pewność w przekazywaniu myśli różnym odbiorcom.",
+      limitation:
+        "Projekt rozwojowy w toku; kolejne etapy będą dodawane po ich ukończeniu.",
     },
   },
 } satisfies PortfolioContent;

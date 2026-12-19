@@ -1,7 +1,7 @@
 export const languages = ["en", "pl", "uk"] as const;
 export type Language = (typeof languages)[number];
 export type ExperienceId = "dentons" | "pontera" | "worknest" | "epam";
-export type ProjectId = "daily-report" | "follow-up" | "portfolio";
+export type ProjectId = "daily-report" | "follow-up" | "portfolio" | "toastmasters";
 export type SkillId = "automation" | "data" | "collaboration";
 export interface ExperienceFact {
   id: ExperienceId;
@@ -45,7 +45,6 @@ export interface PortfolioContent {
   focus: string;
   focusTitle: string;
   about: string[];
-  professionalDevelopment: string;
   nav: { experience: string; projects: string; about: string; contact: string };
   ui: {
     skip: string;

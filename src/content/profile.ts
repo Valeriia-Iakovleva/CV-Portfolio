@@ -70,6 +70,14 @@ export const projectFacts = [
     pullRequest: "https://github.com/Valeriia-Iakovleva/CV-Portfolio/pull/1",
     live: "https://valeriia-iakovleva.github.io/CV-Portfolio/",
   },
+  {
+    id: "toastmasters",
+    status: "in-progress",
+    tools: [],
+    repo: null,
+    pullRequest: null,
+    live: null,
+  },
 ] as const satisfies readonly ProjectFact[];
 export const skillTools = {
   automation: [

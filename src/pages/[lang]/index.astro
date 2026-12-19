@@ -65,10 +65,7 @@ const projectGroups = ['completed', 'in-progress'] as const;
   <section id="about" class="cv-section" aria-labelledby="about-heading">
     <SectionHeading id="about-heading" number="03" title={content.ui.aboutTitle} />
     <div class="about-layout">
-      <div class="about-copy">
-        {content.about.map(paragraph => <p>{paragraph}</p>)}
-        <p>{content.professionalDevelopment}</p>
-      </div>
+      <div class="about-copy">{content.about.map(paragraph => <p>{paragraph}</p>)}</div>
       <div class="education">
         <h3 class="eyebrow">{content.ui.educationTitle}</h3>
         <h4>{content.education.degree}</h4>

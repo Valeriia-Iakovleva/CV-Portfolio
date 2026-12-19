@@ -19,8 +19,6 @@ export default {
     "My experience connects finance-related data operations with process improvement. I work with international stakeholders, investigate issues, and help colleagues turn complex processes into clear, repeatable work.",
     "I’m especially interested in the whole path from understanding a business need to building a solution, testing it, documenting it, and helping people use it. My longer-term direction is solution architecture.",
   ],
-  professionalDevelopment:
-    "I joined Toastmasters International in November 2026 to develop my public speaking, storytelling, and communication skills.",
   nav: {
     experience: "Experience",
     projects: "Projects",
@@ -198,6 +196,23 @@ export default {
         "The multilingual introduction is live. This expansion adds experience and project summaries for review.",
       limitation:
         "Work in progress. Code and content are developed with AI assistance and reviewed as the site evolves.",
+    },
+    toastmasters: {
+      title: "Toastmasters International",
+      context: "Personal development · Since November 2026",
+      summary:
+        "A long-term personal development project, planned for at least one year, focused on public speaking, storytelling and expressing ideas clearly.",
+      problem:
+        "I want to communicate ideas more clearly and confidently, especially when presenting complex topics.",
+      contribution: [
+        "Joined Toastmasters International in November 2026.",
+        "Started preparing my Icebreaker speech.",
+        "Plan to practise prepared speeches and use feedback to improve structure and delivery.",
+      ],
+      outcome:
+        "Build a consistent speaking practice and become more confident communicating ideas to different audiences.",
+      limitation:
+        "Ongoing learning project; milestones will be added as they are completed.",
     },
   },
 } satisfies PortfolioContent;
